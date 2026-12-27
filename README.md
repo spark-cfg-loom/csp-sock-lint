@@ -1,0 +1,1 @@
+Connects to a local Unix socket serving bookmark sync headers, flags unsafe CSP directives in compact JSON, and exits cleanly on EPIPE.
