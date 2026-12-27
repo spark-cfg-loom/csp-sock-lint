@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+*.orig
+.env.local
+.direnv/
+.mypy_cache/
+.idea/
+coverage/
+.pytest_cache/
